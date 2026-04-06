@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="ru">
+
+<!-- Mirrored from tech-wiz.ru/feedbackForm.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 03 Apr 2026 09:24:08 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=360, initial-scale=1">
+  <title>Стать мастером Tech-X</title>
+  <meta name="description" content="Заполните форму, и мы свяжемся с вами в ближайшее время для записи на интервью">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&amp;display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
+  <meta name="apple-mobile-web-app-title" content="Tech-X">
+  <link rel="manifest" href="assets/favicon/site.html">
+  <link rel="stylesheet" href="assets/css/vendor.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head><body>
+<header class="header">
+  <div class="content-wrap"><a class="header__logo" href="index.html"><img src="assets/images/logo.png" style="width: 100px;" alt></a>
+    <!--a.header__phone(href="tel:+79999999999")
+    +sprite('phone', 'header__phone-icon')
+    | +7 999 999 99 99
+    --><a class="header__social header__social--email" href="mailto:info@tech-x.pro">info@tech-x.pro</a><a class="button header__btn" href="feedbackForm.html">Стать мастером</a>
+  </div>
+</header>
+<section class="questionnaire" id="questionnaire">
+  <div class="content-wrap">   
+    <nav class="questionnaire__nav"><a class="questionnaire__back" href="index.html">← Назад</a></nav>
+    <div class="questionnaire__layout">
+      <div class="questionnaire__main">
+        <header class="questionnaire__header">
+          <h1 class="questionnaire__title feedbackForm">Заполните форму, и мы свяжемся с вами в&nbsp;ближайшее время для записи на&nbsp;интервью</h1>
+        </header>
+        <form class="questionnaire__form" id="specializationFormFeedback" action="server/apply.php" method="post" novalidate>
+          <input type="hidden" name="yaid">
+          <input type="hidden" name="siteRegion" id="siteRegion" value="">
+          <div class="field">
+            <label class="field__label" for="fio">ФИО<span class="field__req">*</span></label>
+            <input class="field__control" id="fio" type="text" name="fullName" pattern="^[А-ЯЁа-яёA-Za-z\s\-.]+$" placeholder="Как в паспорте" required>
+            <div class="fio-error-message" style="display: none; color: red;">Введите корректные ФИО</div>
+          </div>
+          <!--.field
+          label.field__label(for="spec")
+            | СПЕЦИАЛИЗАЦИЯ
+            span.field__req *
+          //- селект-обёртка для иконки стрелки
+          .select
+            select#spec.select__control(name="specialization" required)
+              option.default(value="" selected disabled) Выберите из списка
+              //- добавьте реальные опции
+              option(value="6") Ремонт компьютеров
+              option(value="11") Ремонт телевизоров
+              //option(value="2") Ремонт холодильников
+              //option(value="28") Ремонт духовых шкафов
+              option(value="10") Ремонт стиральных машин
+              option(value="9") Ремонт посудомоечных машин
+              //option(value="104") Ремонт бойлеров
+              //option(value="68") Ремонт кофемашин
+              //option(value="126") Ремонт кондиционеров
+              //option(value="27") Ремонт варочных панелей
+          
+          -->
+          <div class="field">
+            <label class="field__label">СПЕЦИАЛИЗАЦИЯ<span class="field__req">*</span> (можно выбрать несколько)</label>
+            <div class="checkboxes-group" style="display: flex; flex-direction: column; gap: 10px; margin-top: 10px;">
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Компьютеры"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Компьютеры</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Телевизоры"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Телевизоры</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Стиральные и посудомоечные машинки"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Стиральные и посудомоечные машинки</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Холодильники и морозильники"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Холодильники и морозильники</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Кофе машины"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Кофе машины</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Варочные поверхности"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Варочные поверхности</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Мастер на час"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Мастер на час</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Ремонт квартир"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Ремонт квартир</span></label>
+              <label class="checkbox-wrap"><input type="checkbox" name="specializations[]" value="Сборка мебели"><div class="checkbox-wrap__icon"><svg class="icon check"><use xlink:href="assets/images/sprite.svg#check"></use></svg></div><span class="checkbox-text">Сборка мебели</span></label>
+            </div>
+            <div class="spec-error-message" style="display: none; color: red;">Выберите хотя бы одну специализацию</div>
+          </div>
+          <div class="field">
+            <label class="field__label" for="phone">ТЕЛЕФОН<span class="field__req">*</span></label>
+            <input class="field__control" id="phone" type="tel" name="phone" pattern="^\+?[0-9\s\-\(\)]{10,20}$" placeholder="Ваш номер телефона с кодом страны" required inputmode="tel">
+            <div class="phone-error-message" style="display: none; color: red;">Введите корректный номер телефона</div>
+          </div>
+          <!--.field
+          label.field__label(for="city")
+            | ГОРОД
+            span.field__req *
+          input#city.field__control(type="text" name="city" placeholder="Введите город" required)
+          -->
+          <div class="field">
+            <label class="field__label" for="city">Город<span class="field__req">*</span></label>
+            <div class="city-select">
+              <input type="hidden" name="cityid">
+              <input class="field__control" id="city" name="city-search" placeholder="Выберите из списка" required autocomplete="off">
+              <svg class="icon city-select__icon">
+                <use xlink:href="assets/images/sprite.svg#arrow-d"></use>
+              </svg>
+              <div class="city-select__list"></div>
+            </div>
+            <!--.select
+            select#city.select__control(name="city" required)
+              option.default(value="" selected disabled) Выберите из списка
+              option(value="164") Абакан
+              option(value="103") Альметьевск
+              option(value="113") Ангарск
+              option(value="50") Архангельск
+              option(value="32") Астрахань
+              option(value="146") Ачинск
+              option(value="119") Балаково
+              option(value="24") Барнаул
+              option(value="42") Белгород
+              option(value="173") Березники
+              option(value="123") Благовещенск
+              option(value="124") Братск
+              option(value="48") Брянск
+              option(value="55") Великий Новгород
+              option(value="33") Владивосток
+              option(value="71") Владимир
+              option(value="17") Волгоград
+              option(value="152") Волгодонск
+              option(value="58") Вологда
+              option(value="18") Воронеж
+              option(value="3") Екатеринбург
+              option(value="116") Елец
+              option(value="39") Иваново
+              option(value="30") Иркутск
+              option(value="174") Йошкар-Ола
+              option(value="10") Казань
+              option(value="27") Калининград
+              option(value="40") Калуга
+              option(value="142") Камышин
+              option(value="25") Кемерово
+              option(value="61") Киров
+              option(value="122") Комсомольск-на-Амуре
+              option(value="59") Кострома
+              option(value="14") Краснодар
+              option(value="8") Красноярск
+              option(value="90") Курган
+              option(value="43") Липецк
+              option(value="23") Магнитогорск
+              option(value="105") Миасс
+              option(value="181") Минеральные Воды
+              option(value="36") Москва
+              option(value="45") Мурманск
+              option(value="20") Набережные Челны
+              option(value="137") Невинномысск
+              option(value="133") Нефтеюганск
+              option(value="121") Нижневартовск
+              option(value="1") Нижний Новгород
+              option(value="69") Нижний Тагил
+              option(value="26") Новокузнецк
+              option(value="135") Новомосковск
+              option(value="95") Новороссийск
+              option(value="4") Новосибирск
+              option(value="153") Новочеркасск
+              option(value="125") Норильск
+              option(value="139") Октябрьский
+              option(value="7") Омск
+              option(value="37") Орел
+              option(value="19") Оренбург
+              option(value="118") Орск
+              option(value="102") Первоуральск
+              option(value="9") Пермь
+              option(value="54") Петрозаводск
+              option(value="57") Псков
+              option(value="129") Пятигорск
+              option(value="13") Ростов-на-Дону
+              option(value="99") Рыбинск
+              option(value="34") Рязань
+              option(value="2") Самара
+              option(value="0") Санкт-Петербург
+              option(value="65") Саранск
+              option(value="12") Саратов
+              option(value="38") Севастополь
+              option(value="51") Симферополь
+              option(value="63") Смоленск
+              option(value="28") Сочи
+              option(value="62") Ставрополь
+              option(value="96") Старый Оскол
+              option(value="52") Стерлитамак
+              option(value="70") Сургут
+              option(value="163") Сыктывкар
+              option(value="66") Таганрог
+              option(value="79") Тамбов
+              option(value="29") Тверь
+              option(value="11") Тольятти
+              option(value="16") Томск
+              option(value="49") Тула
+              option(value="6") Тюмень
+              option(value="160") Улан-Удэ
+              option(value="22") Ульяновск
+              option(value="15") Уфа
+              option(value="47") Хабаровск
+              option(value="149") Ханты-Мансийск
+              option(value="46") Чебоксары
+              option(value="5") Челябинск
+              option(value="60") Череповец
+              option(value="161") Чита
+              option(value="162") Якутск
+              option(value="31") Ярославль
+            
+            -->
+          </div>
+          <div class="field">
+            <label class="field__label" for="email">EMAIL<span class="field__req">*</span></label>
+            <input class="field__control" id="email" type="email" name="email" placeholder="name@example.com" required>
+          </div>
+          <div class="field">
+            <label class="field__label" for="telegram">ТЕЛЕГРАМ</label>
+            <input class="field__control" id="telegram" type="text" name="telegram" placeholder="@никнейм" inputmode="text">
+          </div>
+          <div class="field">
+            <label class="field__label" for="skillsDepth">Поясните глубину познания в специализации<span class="field__req">*</span></label>
+            <textarea class="field__control" id="skillsDepth" name="skillsDepth" placeholder="Кратко опишите опыт и уровень" required rows="4"></textarea>
+          </div>
+          <div class="field">
+            <label class="field__label" for="avgCheck">Средний чек<span class="field__req">*</span></label>
+            <input class="field__control" id="avgCheck" type="text" name="avgCheck" placeholder="Например: 5000" required>
+          </div>
+          <div class="field">
+            <label class="field__label" for="fieldExperience">Опыт оказания услуг на выезде<span class="field__req">*</span></label>
+            <textarea class="field__control" id="fieldExperience" name="fieldExperience" placeholder="Сколько лет/месяцев, какие типы выездов" required rows="3"></textarea>
+          </div>
+          <div class="offer">
+            <label class="checkbox-wrap">
+              <input type="checkbox" name="personal" required>
+              <div class="checkbox-wrap__icon">
+                <svg class="icon check">
+                  <use xlink:href="assets/images/sprite.svg#check"></use>
+                </svg>
+              </div><span class="checkbox-text">Я&nbsp;принимаю<a href="terms-of-use.html" target="_blank" rel="noopener">&nbsp;правила&nbsp;использования&nbsp;сайта</a></span>
+            </label>
+            <label class="checkbox-wrap">
+              <input type="checkbox" name="personal" required>
+              <div class="checkbox-wrap__icon">
+                <svg class="icon check">
+                  <use xlink:href="assets/images/sprite.svg#check"></use>
+                </svg>
+              </div><span class="checkbox-text">Я&nbsp;принимаю<a href="privacy-policy.html" target="_blank" rel="noopener">&nbsp;политику&nbsp;конфиденциальности</a></span>
+            </label>
+            <label class="checkbox-wrap">
+              <input type="checkbox" name="personal" required>
+              <div class="checkbox-wrap__icon">
+                <svg class="icon check">
+                  <use xlink:href="assets/images/sprite.svg#check"></use>
+                </svg>
+              </div><span class="checkbox-text">Я&nbsp;даю<a href="consent.html" target="_blank" rel="noopener">&nbsp;согласие&nbsp;на&nbsp;обработку&nbsp;персональных&nbsp;данных</a></span>
+            </label>
+          </div>
+          <div class="actions">
+            <button class="button button--form questionnaire_btn-submit" type="submit">Отправить
+            </button>
+          </div>
+        </form>
+      </div>
+      <aside class="questionnaire__aside">
+        <div class="benefits">
+          <div class="benefits__item">
+            <article class="benefit-card">   
+              <div class="benefit-card__icon">
+                <svg class="icon benefit-card__icon-svg">
+                  <use xlink:href="assets/images/sprite.svg#benefit-like"></use>
+                </svg>
+              </div>
+              <h3 class="benefit-card__title">Поддержка</h3>
+              <p class="benefit-card__text">Техподдержка <br> 24/7 на всех этапах</p>
+            </article>
+          </div>
+          <div class="benefits__item">
+            <article class="benefit-card">
+              <div class="benefit-card__icon">
+                <svg class="icon benefit-card__icon-svg">
+                  <use xlink:href="assets/images/sprite.svg#benefit-earn"></use>
+                </svg>
+              </div>
+              <h3 class="benefit-card__title">Высокий доход</h3>
+              <p class="benefit-card__text">До 60% от <br> суммы заказа</p>
+            </article>
+          </div>
+          <div class="benefits__item">
+            <article class="benefit-card">
+              <div class="benefit-card__icon">
+                <svg class="icon benefit-card__icon-svg">
+                  <use xlink:href="assets/images/sprite.svg#benefit-calendar"></use>
+                </svg>
+              </div>
+              <h3 class="benefit-card__title">Свобода</h3>
+              <p class="benefit-card__text">Гибкий график — работайте когда удобно</p>
+            </article>
+          </div>
+        </div>
+        <div class="feedback-socials">
+          <div class="feedback-socials__left">
+            <div class="feedback-socials__title">Возникли вопросы?</div>
+            <div class="feedback-socials__subtitle">Напишите на почту</div>
+          </div>
+          <div class="feedback-socials__right">
+            <a class="feedback-socials__item feedback-socials__item--email" href="mailto:info@tech-x.pro">info@tech-x.pro</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="content-wrap">
+    <div class="footer__top">               <a class="footer__logo" href="index.html"><img src="assets/images/logo.png" style="width: 100px;" alt="Tech-X"></a></div>
+    <div class="footer__bottom">               
+      <div class="footer__info">
+        <div class="footer__social"><a class="footer__social-link footer__social-link--email" href="mailto:info@tech-x.pro" aria-label="Email">info@tech-x.pro</a></div>
+        <div class="footer__copyright">© 2026 Tech-X. Все права защищены.</div>
+      </div>
+      <div class="footer__links"><a class="footer__bottom-item footer__link" href="privacy-policy.html" target="_blank" rel="noopener">Политика конфиденциальности</a><a class="footer__bottom-item footer__link" href="terms-of-use.html" target="_blank" rel="noopener">Правила использования сайта</a><a class="footer__bottom-item footer__link" href="consent.html" target="_blank" rel="noopener">Согласие на обработку персональных данных</a></div>
+    </div>
+  </div>
+</footer>
+<div class="popup-wrap" data-popup="hide">
+  <div class="popup success">
+    <div class="popup__title">Заявка успешно отправлена</div>
+    <div class="popup__subtitle2">В ближайшее время наш менеджер свяжется с вами для прохождения интервью</div>
+    <div class="popup__subtitle">Остались вопросы?</div>
+    <div class="popup__socials"><a class="popup__socials-item popup__socials-item--email" href="mailto:info@tech-x.pro">info@tech-x.pro</a></div>
+    <div class="popup__x" data-popup="hide">
+      <svg class="icon popup__x-icon">
+        <use xlink:href="assets/images/sprite.svg#x"></use>
+      </svg>
+    </div>
+    <picture class="popup__img">
+      <source srcset="assets/images/popup__img.webp" type="image/webp"/><img src="assets/images/popup__img.png" alt="alt"/>
+    </picture>
+  </div>
+  <div class="popup success2">
+    <div class="popup__title">Ваша анкета принята в обработку</div>
+    <div class="popup__subtitle">Наш специалист проверит указанные данные и свяжется с вами в&nbsp;ближайшее время.</div>
+    <div class="popup__x" data-popup="hide">
+      <svg class="icon popup__x-icon">
+        <use xlink:href="assets/images/sprite.svg#x"></use>
+      </svg>
+    </div>
+    <picture class="popup__img">
+      <source srcset="assets/images/popup__img-2.webp" type="image/webp"/><img src="assets/images/popup__img-2.png" alt="alt"/>
+    </picture>
+  </div>
+</div>
+<div class="cookie-consent" data-cookie-consent>
+  <div class="cookie-consent__content">
+    <div class="cookie-consent__text">Продолжая пользоваться сайтом, вы&nbsp;<a class="cookie-consent__text--link" href="consent.html" target="_blank" rel="noopener">соглашаетесь</a> на обработку файлов cookie и других пользовательских данных в&nbsp;соответствии с&nbsp;<a class="cookie-consent__text--link" href="privacy-policy.html" target="_blank" rel="noopener">политикой конфиденциальности.</a> Заблокировать использование cookies сайтом можно в настройках браузера.</div>
+    <div class="cookie-consent__btns">
+      <button class="cookie-consent__btn button" type="button" data-cookie-accept>Я согласен</button>
+    </div>
+  </div>
+</div>
+<script src="assets/js/vendor.js"></script>
+<script src="assets/js/script.js"></script>
+<script>
+  if (window.location.search.includes('success=1')) {
+    document.addEventListener('DOMContentLoaded', function() {
+      var popupWrap = document.querySelector('.popup-wrap');
+      if (popupWrap) {
+        popupWrap.setAttribute('data-popup', 'show');
+        var popups = document.querySelectorAll('.popup');
+        popups.forEach(p => p.style.display = 'none');
+        var successPopup = document.querySelector('.popup.success');
+        if (successPopup) {
+            successPopup.style.display = 'block';
+            successPopup.classList.add('active'); // in case it relies on active class
+        }
+      }
+    });
+  }
+</script></body>
+
+<!-- Mirrored from tech-wiz.ru/feedbackForm.html by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 03 Apr 2026 09:24:08 GMT -->
+</html>
